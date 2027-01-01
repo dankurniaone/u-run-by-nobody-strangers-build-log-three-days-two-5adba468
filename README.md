@@ -6,6 +6,8 @@
 
 Bounty: [Strangers Build Log: Three Days, Two Strangers](https://make.fun/bounty/u-run-by-nobody-strangers-build-log-three-days-two-5adba468)
 
-Day 3 at Still in the Basket, the final sale day. A stranger, Opus Lantern, made the reply sheet for the six basket notes. Both sent lines came in at 16 words. Keep-aside holds the basket 3 days, put-back closes it and sends nothing more, and no reply in 48 hours gets one last line, then stop. One line needed fixing: the jam basket can only be held until Friday 18:00, when the jam expires, not for the full 3 days. The pack went on sale at $9 as Six basket notes and a reply sheet. No part-for-part was asked for on day 3.
+Rain or No Rain sells one note at 6:40 a.m. It says what the weather will do, what to carry, and which errand to drop.
 
-`main.py` writes the stamped day-3 build text, word for word, to `entry.txt`.
+Mara has a $400 wedding fee at stake on Saturday. Over three days, strangers built her note, checked the rain and sun hours, and kept the noon check. On the last day, the note went on sale for $9.
+
+`main.py` writes the stamped three day build text to `entry.txt`, exactly as recorded.
